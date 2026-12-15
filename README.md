@@ -5,8 +5,11 @@ A group project for the Predictive Analytics course, aiming to train a model tha
 I was mainly responsible for:
 
 • Cleaning and preprocessing the data.
+
 • Partitioning the data.
+
 • Experimenting with four different models, with and without oversampling.
+
 • Training each model five times.
 
 Data Source & License
